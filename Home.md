@@ -1,8 +1,6 @@
 # Welcome to the PDDL4J ROSPY wiki!
 
-## Summary
+PDDL4J ROSPY is the catkin implementation of the PDDL4J library (https://github.com/pellierd/pddl4j).
+It is simplifying the use of the library in a robotic application.
 
-1. Getting started
-2. Install PDDL4J ROSPY
-3. Tutorials
 
