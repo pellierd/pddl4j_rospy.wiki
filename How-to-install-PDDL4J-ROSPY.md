@@ -23,4 +23,5 @@ When the pddl4_rospy project is cloned in you catkin directory, it needs to be b
 > cd ~/my_catkin_directory/
 
 > catkin_make
+
 This can take a while if you have many packages installed in you catkin environment.
