@@ -15,9 +15,9 @@ For example if you want to display all the actions and parameters of the plan :
 
 ```python
 #printing the action and all the parameters
-	for action in sequentialPlan.actions():
-		print("action : " + action._get_name()),
-		for parameter in action._get_parameters():
-			print(parameter),
-		print("\n"),
+for action in sequentialPlan.actions():
+	print("action : " + action._get_name()),
+	for parameter in action._get_parameters():
+		print(parameter),
+	print("\n"),
 ```
