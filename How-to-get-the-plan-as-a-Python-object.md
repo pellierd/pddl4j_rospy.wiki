@@ -10,4 +10,14 @@ import cPickle as pickle
 sequentialPlan = pickle.loads(serializedJsonPythonObject)
 ```
 
-the sequentialPlan is a representation of the [SequentialPlan](https://github.com/pellierd/pddl4j_rospy/blob/devel/src/libs/util/SequentialPlan.py) class.
+the sequentialPlan object is a representation of the [SequentialPlan](https://github.com/pellierd/pddl4j_rospy/blob/devel/src/libs/util/SequentialPlan.py) class.
+For example if you want to display all the actions and parameters of the plan : 
+
+```python
+#printing the action and all the parameters
+	for action in sequentialPlan.actions():
+		print("action : " + action._get_name()),
+		for parameter in action._get_parameters():
+			print(parameter),
+		print("\n"),
+```
