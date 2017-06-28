@@ -3,3 +3,4 @@
 3. [How to install PDDL4J ROSPY](https://github.com/pellierd/pddl4j_rospy/wiki/How-to-install-PDDL4J-ROSPY)
 4. [How to run PDDL4J ROSPY](https://github.com/pellierd/pddl4j_rospy/wiki/How-to-run-PDDL4J-ROSPY)
 5. [Messages and services of PDDL4J ROSPY](https://github.com/pellierd/pddl4j_rospy/wiki/Messages-and-services-of-PDDL4J-ROSPY)
+6. [How to get the plan as a Python object](https://github.com/pellierd/pddl4j_rospy/wiki/How-to-get-the-plan-as-a-Python-object)
