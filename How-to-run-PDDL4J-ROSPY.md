@@ -26,7 +26,7 @@ To run this test script use rosrun :
 
 ## Launching the Planner node synchronously
 
-You can initiate the node with is client/server interfaces : 
+You can initiate the node with his client/server interfaces : 
 
 > rosrun pddl4j_rospy Planner.py sync
 
