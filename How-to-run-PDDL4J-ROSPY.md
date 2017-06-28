@@ -22,7 +22,7 @@ This test script simply ask the Planner node for the problem [mojito.pddl](https
 
 To run this test script use rosrun : 
 
-> rosrun pddl4j_rospy testPlannerNode.py
+> rosrun pddl4j_rospy testPlannerNodeAsync.py
 
 ## Launching the Planner node synchronously
 
@@ -30,5 +30,7 @@ You can initiate the node with is client/server interfaces :
 
 > rosrun pddl4j_rospy Planner.py sync
 
-There's an example script in the [src/examples](https://github.com/pellierd/pddl4j_rospy/blob/devel/src/examples/testPlannerNodeSync.py) directory.
+There's an [example script](https://github.com/pellierd/pddl4j_rospy/blob/devel/src/examples/testPlannerNodeSync.py) in the src/examples directory. To launch it : 
+
+> rosrun pddl4j_rospy testPlannerNodeSync.py
 
