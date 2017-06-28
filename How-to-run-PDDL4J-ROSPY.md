@@ -14,7 +14,7 @@ To launch the node, use the rosrun command from the root of the pddl4j_rospy pac
 
 When the node is launched, you can Publish on the domain_problem_from_controller_topic topic and Subscribe to the plan_from_pddl4j_topic topic. We'll see the message structure in the [message structure tutorial]().
 
-## Basic utilization
+### Basic utilization
 
 A basic utilization of the PDDL4J ROSPY node is available here : [testPlanner](https://github.com/pellierd/pddl4j_rospy/blob/devel/src/tests/testPlannerNodeAsync.py)
 
@@ -29,6 +29,8 @@ To run this test script use rosrun :
 You can initiate the node with is client/server interfaces : 
 
 > rosrun pddl4j_rospy Planner.py sync
+
+### Basic utilization
 
 There's an [example script](https://github.com/pellierd/pddl4j_rospy/blob/devel/src/examples/testPlannerNodeSync.py) in the src/examples directory. To launch it : 
 
