@@ -21,5 +21,13 @@ The answer is a string message structured like : **PathToThePlanAsJsonFile___pro
 * problemResolved : True/False 
 * pathToTheDomainFile/NameOfTheExempleDirectory : Path to the domain.pddl file used to solve the problem
 * pathToTheProblemFile/NameOfTheExempleProblem : Path to the problem.pddl file
-* SerializedVersionOfThePlanAsAnObject : Serialized representation of the plan as a Python object. (to deserialize it check [How to get the plan as a Python object]()
+* SerializedVersionOfThePlanAsAnObject : Serialized representation of the plan as a Python object. (to deserialize it check [How to get the plan as a Python object](https://github.com/pellierd/pddl4j_rospy/wiki/How-to-get-the-plan-as-a-Python-object)
 * OperationStatus : The status of the operation (for now Ok or fileNotFound)
+
+## Services in PDDL4J ROSPY
+
+To use PDDL4J ROSPY synchronously, you need to ask the serverDomainNameProblem server with a **RequestPlannerPlanification.srv** structure. 
+
+This structure is described in the [srv/RequestPlannerPlanification.srv](https://github.com/pellierd/pddl4j_rospy/blob/devel/srv/RequestPlannerPlanification.srv) file.
+
+It is the same as the topic message : the two arguments are problemDirectory and problemName and the returned value, named data is structured just like the plan_from_pddl4j_topic message.
