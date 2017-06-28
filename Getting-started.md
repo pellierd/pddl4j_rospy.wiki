@@ -9,3 +9,6 @@ ROS provides an installation tutorial at http://wiki.ros.org/catkin
 PDDL4J library is available at https://github.com/pellierd/pddl4j
 
 Follow the README.md to build it.
+
+
+Now that the environment is ready, let's install PDDL4J ROSPY :+1: 
