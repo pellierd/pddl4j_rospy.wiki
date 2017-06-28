@@ -16,3 +16,6 @@ This script write in a configuration file all the paths it needs to work properl
 > cd ~/my_catkin_directory/src/pddl4j_rospy
 
 > ./setupPlanner.py
+
+
+Now that PDDL4J ROPSY is installed, let's launch it :+1: : https://github.com/pellierd/pddl4j_rospy/wiki/How-to-run-PDDL4J-ROSPY
