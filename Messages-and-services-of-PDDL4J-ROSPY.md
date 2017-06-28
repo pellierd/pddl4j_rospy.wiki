@@ -1,1 +1,14 @@
 # Messages and services of PDDL4J ROSPY
+
+PDDL4J ROSPY provides the two ROS communication interfaces : topics and services.
+If you are not familiar with these interfaces see [this link](http://wiki.ros.org/ROS/Tutorials/CreatingMsgAndSrv).
+
+## Messages in PDDL4J ROSPY
+
+To use PDDL4J ROSPY asynchronously, you need to Publish on the domain_problem_from_controller_topic topic and Subscribe to the  plan_from_pddl4j_topic topic.
+
+### Publish on the topic
+
+Asking the node to solve a problem is made by publishing a message on the domain_problem_from_controller_topic topic. The structure of the message must be : **problemDirectory__problemName**.
+* problemDirectory can be a directory in [pddl/problems](https://github.com/pellierd/pddl4j_rospy/tree/devel/pddl/problems) (for exemple : "barman") or an absolute path to any domain.pddl file.
+* problemName can be a .pddl problem file in [pddl/problems/problemDirectory](https://github.com/pellierd/pddl4j_rospy/tree/devel/pddl/problems/barman) (for exemple : "mojito") or an absolute path to any problem.pddl file.
