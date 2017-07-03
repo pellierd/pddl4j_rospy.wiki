@@ -11,11 +11,11 @@ First you need to clone this repository in you catkin directory:
 
 ## Setup the PDDL4J ROSPY node
 
-When catkin is ready, run the setupPlanner.py file to configure the node.
+When catkin is ready, run the setup.py file to configure the node.
 This script write in a configuration file all the paths it needs to work properly then it checks if PDDL4J is installed and built finally it makes the catkin environment.
 > cd ~/my_catkin_directory/src/pddl4j_rospy
 
-> ./setupPlanner.py
+> ./setup.py
 
 
 Now that PDDL4J ROPSY is installed, let's launch it :+1: : https://github.com/pellierd/pddl4j_rospy/wiki/How-to-run-PDDL4J-ROSPY
