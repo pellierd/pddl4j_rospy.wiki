@@ -16,7 +16,7 @@ When the node is launched, you can Publish on the domain_problem_from_controller
 
 ### Basic utilization
 
-A basic utilization of the PDDL4J ROSPY node is available here : [testPlanner](https://github.com/pellierd/pddl4j_rospy/tree/master/src/python/testPlannerNodeAsync.py)
+A basic utilization of the PDDL4J ROSPY node is available here : [testPlanner](https://github.com/pellierd/pddl4j_rospy/blob/master/src/python/testPlannerNodeAsync.py)
 
 This test script simply ask the Planner node for the problem [mojito.pddl](https://github.com/pellierd/pddl4j_rospy/tree/master/pddl/problems/barman/mojito.pddl) in the [barman domain](https://github.com/pellierd/pddl4j_rospy/tree/master/pddl/problems/barman/domain.pddl) in an asynchronous way. Then it is displaying the actions and the parameters received from the Planner.
 
