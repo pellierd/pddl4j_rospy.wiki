@@ -4,7 +4,7 @@ PDDL4J ROSPY is a catkin package with several nodes. If you aren't familiar with
 
 ## Launching the Planner node asynchronously
 
-The main node of PDDL4J ROSPY is [Planner](https://github.com/pellierd/pddl4j_rospy/tree/master/src/python/Planner.py). 
+The main node of PDDL4J ROSPY is [Planner](https://github.com/pellierd/pddl4j_rospy/blob/master/src/python/Planner.py). 
 
 To launch the node, use the rosrun command from the root of the pddl4j_rospy package.
 
