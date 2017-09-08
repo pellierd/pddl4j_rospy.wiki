@@ -4,7 +4,7 @@ PDDL4J ROSPY is a catkin package with several nodes. If you aren't familiar with
 
 ## Launching the Planner node asynchronously
 
-The main node of PDDL4J ROSPY is [Planner](https://github.com/pellierd/pddl4j_rospy/tree/master/src/pythonPlanner.py). 
+The main node of PDDL4J ROSPY is [Planner](https://github.com/pellierd/pddl4j_rospy/tree/master/src/python/Planner.py). 
 
 To launch the node, use the rosrun command from the root of the pddl4j_rospy package.
 
@@ -16,7 +16,7 @@ When the node is launched, you can Publish on the domain_problem_from_controller
 
 ### Basic utilization
 
-A basic utilization of the PDDL4J ROSPY node is available here : [testPlanner](https://github.com/pellierd/pddl4j_rospy/blob/devel/src/tests/testPlannerNodeAsync.py)
+A basic utilization of the PDDL4J ROSPY node is available here : [testPlanner](https://github.com/pellierd/pddl4j_rospy/tree/master/src/python/testPlannerNodeAsync.py)
 
 This test script simply ask the Planner node for the problem [mojito.pddl](https://github.com/pellierd/pddl4j_rospy/tree/master/pddl/problems/barman/mojito.pddl) in the [barman domain](https://github.com/pellierd/pddl4j_rospy/tree/master/pddl/problems/barman/domain.pddl) in an asynchronous way. Then it is displaying the actions and the parameters received from the Planner.
 
